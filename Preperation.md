@@ -2,5 +2,5 @@
 * SXA Instance
 * Habitat Instance
 
-* INT System
-* Shared Database
+* INT System (final test)
+* Shared development database
