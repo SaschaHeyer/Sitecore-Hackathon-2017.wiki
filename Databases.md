@@ -2,6 +2,6 @@
 
 Databases
 
-* hackathon.sxa.dev **done**
+* hackathon.sxa.dev - **done**
 * hackathon.habitat.dev
 * hackathon.virgin.dev
