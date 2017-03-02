@@ -21,6 +21,7 @@ please use
 # Preview Server
 * **Folder:** C:\projects\HackathonSitecoreTriumvirat
 * Windows Security already set
+* Host File already prepared with all 3 domains
 
 ***
 
