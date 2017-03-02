@@ -9,8 +9,8 @@ please use
 
 # Databases
 
-* hackathon.sxa.dev - ![done](https://placehold.it/15/c5f015/000000?text=+) `#c5f015`
-* hackathon.sxa.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `#c5f015`
+* hackathon.sxa.dev - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
+* hackathon.sxa.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * hackathon.habitat.dev
 * hackathon.habitat.int
 * hackathon.virgin.dev
