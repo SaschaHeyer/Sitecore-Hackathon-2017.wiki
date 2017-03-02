@@ -4,6 +4,9 @@
 # Database User
 please use 
 
+* Username: HackathonSitecoreTriumvirat
+* Password: HackathonSitecoreTriumvirat
+
 # Databases
 
 ## hackathon.sxa.dev - **done**
