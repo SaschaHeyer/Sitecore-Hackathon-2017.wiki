@@ -19,7 +19,10 @@ please use
 # Mongo Databse
 
 # Preview Server
-**Folder:** C:\projects\HackathonSitecoreTriumvirat
+* **Folder:** C:\projects\HackathonSitecoreTriumvirat
+* Windows Security already set
+
+***
 
 * SXA - 192.168.10.57 www.hackathon.sxa.int
 * Habitat - 192.168.10.57 www.hackathon.habitat.int
