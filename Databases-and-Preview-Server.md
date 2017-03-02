@@ -25,6 +25,6 @@ please use
 
 ***
 
-* SXA - 192.168.10.57 www.hackathon.sxa.int
+* SXA - 192.168.10.57 www.hackathon.sxa.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Habitat - 192.168.10.57 www.hackathon.habitat.int
 * Virgin - 192.168.10.57 www.hackathon.virgin.int
