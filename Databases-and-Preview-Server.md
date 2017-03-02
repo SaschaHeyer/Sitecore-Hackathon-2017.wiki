@@ -19,6 +19,6 @@ please use
 # Preview Server
 **Folder:** C:\projects\HackathonSitecoreTriumvirat
 
-* SXA - www.hackathon.sxa.int
-* Habitat - www.hackathon.habitat.int
-* Virgin - www.hackathon.virghin.int
+* SXA - 192.168.10.57 www.hackathon.sxa.int
+* Habitat - 192.168.10.57 www.hackathon.habitat.int
+* Virgin - 192.168.10.57 www.hackathon.virghin.int
