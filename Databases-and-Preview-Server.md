@@ -9,12 +9,12 @@ please use
 
 # Databases
 
-## hackathon.sxa.dev - **done**
-## hackathon.sxa.int
-## hackathon.habitat.dev
-## hackathon.habitat.int
-## hackathon.virgin.dev
-## hackathon.virgin.int
+* hackathon.sxa.dev - **done**
+* hackathon.sxa.int
+* hackathon.habitat.dev
+* hackathon.habitat.int
+* hackathon.virgin.dev
+* hackathon.virgin.int
 
 # Preview Server
 **Folder:** C:\projects\HackathonSitecoreTriumvirat
