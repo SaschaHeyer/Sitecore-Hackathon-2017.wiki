@@ -13,8 +13,8 @@ please use
 * hackathon.sxa.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * hackathon.habitat.dev
 * hackathon.habitat.int
-* hackathon.virgin.dev
-* hackathon.virgin.int
+* hackathon.virgin.dev - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
+* hackathon.virgin.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 
 # Mongo Databse
 
@@ -27,7 +27,7 @@ please use
 
 * SXA - 192.168.10.57 www.hackathon.sxa.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Habitat - 192.168.10.57 www.hackathon.habitat.int
-* Virgin - 192.168.10.57 www.hackathon.virgin.int
+* Virgin - 192.168.10.57 www.hackathon.virgin.int - ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 
 
 # Development
