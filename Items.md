@@ -6,4 +6,4 @@
 
 ## Templates
 * /sitecore/templates/Feature/Experience Accelerator/Hackathon
-*/sitecore/templates/Foundation/Experience Accelerator/Hackathon
+* /sitecore/templates/Foundation/Experience Accelerator/Hackathon
