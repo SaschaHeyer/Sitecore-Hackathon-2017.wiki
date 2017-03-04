@@ -12,7 +12,7 @@
 # Extension Features 1
 * Frontend
 
-* Input-Checkbox
+* Input-Checkbox ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Select-List
 * Input-Date
 * Textarea
