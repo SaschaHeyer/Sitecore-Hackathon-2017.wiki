@@ -13,7 +13,6 @@
 * Frontend
 
 * Input-Checkbox
-* Checkbox-List
 * Select-List
 * Input-Date
 * Textarea
@@ -28,6 +27,8 @@
 * Report (depends on DB)
 * Conditional Fields
 * Tests
+* Checkbox-List
+* Captcha
 * Rendering Tree -> Content Tree 
 
 **Beer**
