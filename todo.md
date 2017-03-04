@@ -1,1 +1,2 @@
 * forms configurations folder in settings template als default hinzufügen
+* ** mailserver informationen aus dem settings item entfernen **
