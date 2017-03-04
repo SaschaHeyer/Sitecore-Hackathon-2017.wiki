@@ -5,7 +5,7 @@
 * Send Button (Postback)
 * Form sent by mail (.net/sitecore)
 * Tentant Setting (Feature selection, remove from tenant rendering, set as new feature during installation)
-* Form Settings (mailserver, from, username, password, port)
+* Form Settings (mailserver, from, username, password, port, ssl)
 
 **Beer**
 
