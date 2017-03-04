@@ -10,4 +10,4 @@
 
 ## Settings
 * /sitecore/system/Settings/Feature/Experience Accelerator/Hackathon
-/sitecore/system/Settings/Foundation/Experience Accelerator/Mail
+* /sitecore/system/Settings/Foundation/Experience Accelerator/Mail
