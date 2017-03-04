@@ -1,7 +1,6 @@
 # Basic Features
-* Form (with splitter)
-* Fields (Input Text, each is Variant)
-* Rendering Tree -> Content Tree
+* Form (with splitter) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
+* Fields (Input Text, each is Variant) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Send Button (Postback)
 * Form sent by mail (.net/sitecore)
 * Tentant Setting (Feature selection, remove from tenant rendering, set as new feature during installation)
@@ -22,5 +21,6 @@
 * Report (depends on DB)
 * Conditional Fields
 * Tests
+* Rendering Tree -> Content Tree 
 
 **Beer**
