@@ -7,3 +7,7 @@
 ## Templates
 * /sitecore/templates/Feature/Experience Accelerator/Hackathon
 * /sitecore/templates/Foundation/Experience Accelerator/Mail
+
+## Settings
+* /sitecore/system/Settings/Feature/Experience Accelerator/Hackathon
+/sitecore/system/Settings/Foundation/Experience Accelerator/Mail
