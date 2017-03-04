@@ -4,6 +4,8 @@
 * Rendering Tree -> Content Tree
 * Send Button (Postback)
 * Form sent by mail (.net/sitecore)
+* Tentant Setting (Feature selection, remove from tenant rendering, set as new feature during installation)
+* 
 
 **Beer**
 
