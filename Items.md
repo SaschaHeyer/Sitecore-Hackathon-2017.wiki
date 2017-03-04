@@ -11,3 +11,6 @@
 ## Settings
 * /sitecore/system/Settings/Feature/Experience Accelerator/Hackathon
 * /sitecore/system/Settings/Foundation/Experience Accelerator/Mail
+
+## Custom Experience Buttons (**CORE **Database)
+* /sitecore/content/Applications/WebEdit/Custom Experience Buttons/Edit Form
