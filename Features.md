@@ -15,7 +15,7 @@
 * Input-Checkbox ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Select-List
 * Input-Date
-* Textarea
+* Textarea ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 
 * Form input to DB
 
