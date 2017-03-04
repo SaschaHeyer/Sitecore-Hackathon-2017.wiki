@@ -11,7 +11,13 @@
 
 # Extension Features 1
 * Frontend
-* Fields: (Input-Checkbox, Select-List, Textarea)
+
+* Input-Checkbox
+* Checkbox-List
+* Select-List
+* Input-Date
+* Textarea
+
 * Form input to DB
 
 **Beer**
