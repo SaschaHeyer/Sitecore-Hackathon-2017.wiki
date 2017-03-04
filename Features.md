@@ -1,7 +1,7 @@
 # Basic Features
 * Form (with splitter) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Fields (Input Text, each is Variant) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
-* Send Button (Postback) `done`
+* Send Button (Postback) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Form sent by mail (.net/sitecore) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Tentant Setting (Feature selection, remove from tenant rendering, set as new feature during installation) ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Experience Editor Form buttons for rendering ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
