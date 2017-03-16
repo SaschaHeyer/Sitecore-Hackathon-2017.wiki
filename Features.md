@@ -10,11 +10,9 @@
 **Beer**
 
 # Extension Features 1
-* Frontend
-
 * Input-Checkbox ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Select-List
-* Input-Date
+* Input-Date ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Textarea ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 
 * Form input to DB
