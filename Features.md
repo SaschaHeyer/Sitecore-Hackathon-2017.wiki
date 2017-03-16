@@ -23,7 +23,7 @@
 
 # Extension Features 2
 * Validation of input
-* Set field as mandatory
+* Set field as mandatory ![done](https://placehold.it/15/c5f015/000000?text=+) `done`
 * Report (depends on DB)
 * Conditional Fields
 * Tests
